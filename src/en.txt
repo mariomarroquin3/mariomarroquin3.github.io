@@ -1017,3 +1017,36 @@ GCI 2026 · Telecom churn
 
 ### proyectos.161
 Final project of the GCI course: a business proposal for an anonymous mobile operator (about 100k customers). An XGBoost model ranks customers by churn risk (0.70 ROC-AUC on the test set; the per-customer signal is weak, so it is used to prioritize, not to decide case by case) and a device-refresh program with an explicit ROI model and an A/B pilot plan. Due on November 28, 2026.
+
+### subnav.011
+Lempa River
+
+### lempa.001
+Time series · Hydrology
+
+### lempa.002
+Independent research
+
+### lempa.003
+1940–2026 · 31,742 days
+
+### lempa.004
+Lempa River · Daily streamflow forecasting with ARIMA, GRU, LSTM, LightGBM and MS-GARCH
+
+### lempa.005
+How far ahead can lower Lempa streamflow be anticipated, and what does a missed flood cost?
+
+### lempa.006
+I compare statistical and machine learning models to forecast daily streamflow at 1, 3 and 7 days, training on 1940–2015 and testing on 2016–2026. Rainfall adds the most at 3 days: the log(q) error drops from 0.44 to 0.33 and NSE rises from 0.58 to 0.73. At 7 days no model is enough without forecast rainfall.
+
+### lempa.007
+<b>What I did:</b> the full analysis, from API data download to a hand-built two-regime MS-GARCH, false positives and negatives with asymmetric costs, grouped k-fold, ablations and research questions. Everything is a model product, there are no gauge measurements, and the report says so.
+
+### lempa.008
+Summary
+
+### lempa.009
+Daily streamflow estimated by GEOGloWS v2 for the lower Lempa, with rainfall from ERA5 and NASA POWER. Models: ARIMA(3,1,2), GRU, LSTM, LightGBM, stacking and MS-GARCH with a Hamilton filter and numba. Includes a study guide, slides and PDF documentation.
+
+### lempa.010
+Project code <span>↗</span>

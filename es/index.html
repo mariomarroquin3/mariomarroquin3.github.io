@@ -146,6 +146,7 @@
 <a href="#p-retina">RetinoVisionAI</a>
 <a href="#p-grainy">Grainy</a>
 <a href="#p-dataminer">VeriMine</a>
+<a href="#p-lempa">Río Lempa</a>
 <a href="#p-infra">Infraestructura e IoT</a>
 <a href="#p-datos">Datos y seguridad</a>
 <a href="#p-otros">Estudios y ERP</a>
@@ -237,6 +238,21 @@
 <details class="abs"><summary>Resumen</summary><p>Un coordinador y tres agentes (datos, análisis y machine learning), hechos con <b>BoxLang AI</b>. Usa SQL de solo lectura, se conecta a bases de datos por MCP y vuelve a ejecutar el SQL de cada cifra para verificarla. Entrega un informe HTML que funciona sin internet. Es un prototipo de hackathon, probado con datos sintéticos y con Claude.</p></details>
 <p class="chips"><span>BoxLang</span><span>BoxLang AI</span><span>MCP</span><span>SQL</span><span>Tribuo</span><span>Claude</span></p>
 <p class="links"><a class="link" href="https://github.com/mariomarroquin3/dataMiner" rel="noopener" target="_blank">Código del proyecto <span>↗</span></a> <a class="link" href="https://github.com/mariomarroquin3/bx-datatools" rel="noopener" target="_blank">Módulo bx-datatools <span>↗</span></a></p>
+</article>
+</div>
+
+<!-- Río Lempa: hidrología -->
+<h3 class="col-title reveal side-title" id="p-lempa" style="margin-top:0">Series de tiempo · Hidrología</h3>
+<div class="pair-grid one">
+<article class="card pair reveal" data-spot="">
+<p class="tag-row"><span class="pill"><i></i>Investigación propia</span><span class="mono muted">1940–2026 · 31,742 días</span></p>
+<h4>Río Lempa · Pronóstico del caudal diario con ARIMA, GRU, LSTM, LightGBM y MS-GARCH</h4>
+<p class="rq">¿Cuánto se puede anticipar el caudal del bajo Lempa y qué cuesta equivocarse en una crecida?</p>
+<p>Comparo modelos estadísticos y de aprendizaje automático para pronosticar el caudal diario a 1, 3 y 7 días, con entrenamiento 1940–2015 y prueba 2016–2026. La lluvia es lo que más aporta a 3 días: el error de log(q) baja de 0.44 a 0.33 y el NSE sube de 0.58 a 0.73. A 7 días ningún modelo basta sin lluvia pronosticada.</p>
+<p class="pair-next"><b>Qué hice:</b> el análisis completo, desde la descarga de datos por API hasta un MS-GARCH de dos regímenes implementado a mano, falsos positivos y negativos con costos asimétricos, k-fold agrupado, ablaciones y preguntas de investigación. Todo es un producto de modelo, no hay aforos, y el reporte lo dice.</p>
+<details class="abs"><summary>Resumen</summary><p>Caudal diario estimado por GEOGloWS v2 para el tramo bajo del Lempa, con lluvia de ERA5 y NASA POWER. Modelos: ARIMA(3,1,2), GRU, LSTM, LightGBM, stacking y MS-GARCH con filtro de Hamilton y numba. Incluye guía de estudio, presentación y documentación en PDF.</p></details>
+<p class="chips"><span>Python</span><span>ARIMA</span><span>GRU</span><span>LSTM</span><span>LightGBM</span><span>MS-GARCH</span><span>ERA5</span></p>
+<p class="links"><a class="link" href="https://github.com/mariomarroquin3/hydrology-analysis" rel="noopener" target="_blank">Código del proyecto <span>↗</span></a></p>
 </article>
 </div>
 
