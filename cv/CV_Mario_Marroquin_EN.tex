@@ -1,0 +1,161 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage[top=1.3cm,bottom=1.2cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdftitle={CV Mario Alejandro Marroquín},pdfauthor={Mario Alejandro Marroquín}]{hyperref}
+\usepackage{microtype}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=2pt,parsep=0pt,label=\textbullet}
+\newcommand{\cvsec}[1]{\vspace{7pt}{\large\bfseries\MakeUppercase{#1}}\par\vspace{1pt}\hrule\vspace{4pt}}
+\newcommand{\ent}[2]{\vspace{3pt}\textbf{#1}\hfill #2\par}
+\newcommand{\sub}[2]{\textit{#1}\hfill\textit{#2}\par}
+\begin{document}
+\begin{center}
+{\Large\bfseries MARIO ALEJANDRO MARROQUÍN}\\[3pt]
+{\small El Salvador \,·\, mario.marroquin.2007@gmail.com \,·\, linkedin.com/in/mario-alejandro-marroquín-305a843a0}\\
+{\small \href{https://github.com/mariomarroquin3}{github.com/mariomarroquin3} \,·\, orcid.org/0009-0000-7244-1997 \,·\, Portfolio: \href{https://mariomarroquin3.github.io}{mariomarroquin3.github.io}}
+\end{center}
+Salvadoran technical student focused on applied mathematics, quantitative modeling, machine learning and AI engineering. Experience developing statistical research pipelines, financial risk models, time-series forecasting, multi-agent systems and production-oriented automation tools, with measurable impact in real-world workflows.
+
+\cvsec{Education}
+\ent{Complejo Educativo “Thomas Jefferson”}{El Salvador}
+\sub{Technical Baccalaureate in Technology Infrastructure and IT Services}{Expected Dec 2026}
+\begin{itemize}
+\item Straight-10 grades and first place in class every year.
+\item Coursework: networks, operating systems, information security and programming.
+\item Conducted an ISO 27001 audit of a savings and credit cooperative: risk analysis, access-control and policy review, and a gap report.
+\end{itemize}
+\cvsec{Experience}
+\ent{Accounting Assistant, Process Automation}{Feb 2026 – Present}
+\sub{J \& C Contadores y Auditores (accounting and audit firm), El Salvador}{}
+\begin{itemize}
+\item Built Partidas DTE (BookiFi suite), a desktop app that reads identifiers from accounting entries (PDF) and merges the matching electronic invoices into one file, cutting a task that took a full afternoon (\textasciitilde{}4 hours) to under 1 minute (over 99\% faster), recurring monthly across multiple clients.
+\item Built DTE Joiner, a second tool that reads the purchases ledger (Excel) and assembles the matching invoice PDFs in ledger order, with resumable progress, missing-invoice alerts and an audit log; similar reduction (\textasciitilde{}4 hours to under 1 minute).
+\item Built a DTE invoice assistant (browser extension plus desktop app) that keeps a client list extracted from PDF invoices and autofills the recipient on the tax authority portal, saving an estimated 70\% of the time.
+\item Developed Excel/VBA macros that generate payroll sheets and journal entries with automatic balance checks, saving an estimated 30 to 40\% of payroll time.
+\item Automated extraction, cleaning and validation of financial data with Python.
+\item Contributed to the implementation of an ERP for a maquila manufacturer (inventory, invoicing, production control, reports).
+\end{itemize}
+\ent{Math Tutor, Community Service}{200 hours}
+\begin{itemize}
+\item Taught mathematics classes, including to grades above my own.
+\end{itemize}
+\cvsec{Research \& projects}
+\ent{Lempa River · Daily streamflow forecasting (1940–2026)}{\href{https://github.com/mariomarroquin3/hydrology-analysis}{github.com/mariomarroquin3/hydrology-analysis}}
+\begin{itemize}
+\item Analyzed 31,742 days of estimated daily streamflow (GEOGloWS v2) for the lower Lempa and compared ARIMA, GRU, LSTM, LightGBM, a stacking ensemble and a two-regime MS-GARCH (hand-built with a Hamilton filter and numba) at 1, 3 and 7 days, training on 1940–2015, testing on 2016–2026 and using grouped k-fold.
+\item Adding ERA5 rainfall as a predictor cut the 3-day log(q) error from 0.44 to 0.33 and raised NSE from 0.58 to 0.73; at 7 days no model is enough without forecast rainfall.
+\item Evaluated false positives and negatives with asymmetric costs, feature ablations, model interpretation, kurtosis and the ENSO effect; wrote a study guide, slides and PDF documentation. Everything is a model product with no gauge data, and the report says so.
+\end{itemize}
+\ent{CryptoRisk}{\href{https://github.com/mariomarroquin3/cryptorisk}{github.com/mariomarroquin3/cryptorisk}}
+\begin{itemize}
+\item Compared 20+ volatility and tail-risk models (GARCH family, HAR, CAViaR, MS-GARCH, RF-QR, LSTM) for 1-day VaR and Expected Shortfall on BTC and ETH with a 500-day walk-forward protocol; evaluated with Kupiec, Christoffersen, Dynamic Quantile, Acerbi-Szekely, FZO, Diebold-Mariano and MCS tests.
+\item Deployed a live dashboard (Next.js, React, Recharts) at \href{https://cryptorisk-mauve.vercel.app}{cryptorisk-mauve.vercel.app}.
+\item Wrote the methodology in LaTeX; findings: Realized-GARCH and CAViaR lead the FZO ranking, MS-GARCH fails to identify stable regimes with a 500-day window.
+\end{itemize}
+\ent{Entropy Arena}{\href{https://github.com/mariomarroquin3/entropy-arena}{github.com/mariomarroquin3/entropy-arena}}
+\begin{itemize}
+\item Designed a framework to compare randomness sources for cryptographic key generation (BIP39/32/48/67, 2-of-3 and 3-of-5 multisig), separating statistical quality (NIST SP 800-22) from real entropy (NIST SP 800-90B); recovered the MT19937 state in 0.02 s and RANDU in 0.26 s.
+\end{itemize}
+\ent{Violence, Institutions and Growth}{\href{https://github.com/mariomarroquin3/data_analyzer}{github.com/mariomarroquin3/data\_analyzer}}
+\begin{itemize}
+\item Built a reproducible two-way fixed-effects pipeline on 8 countries (2000–2024) with small-cluster inference (wild cluster bootstrap, CR2, Driscoll-Kraay), diagnostics and ML triangulation.
+\end{itemize}
+\ent{GCI Global 2026 · Home Credit default risk}{Matsuo Lab, Univ. of Tokyo · \href{https://github.com/mariomarroquin3/gci_home_credit}{github.com/mariomarroquin3/gci\_home\_credit}}
+\begin{itemize}
+\item Predicting loan default (ROC-AUC) on 171k applications with 8\% positives: blend of tuned LightGBM, CatBoost and XGBoost (Optuna), seed-averaging, out-of-fold target encoding and missing-value flags; out-of-fold AUC rose from 0.758 (baseline) to about 0.764, with one branch and one documented result per experiment, negative ones included. Competition in progress.
+\end{itemize}
+\ent{GCI 2026 · Telecom churn (final project)}{}
+\begin{itemize}
+\item XGBoost ranking customers by churn risk (0.70 ROC-AUC on a held-out test set, weak per-customer signal) and a device-refresh proposal with an explicit ROI model and an A/B pilot plan.
+\end{itemize}
+\ent{Grainy · Coffee quality prediction}{National AI Hackathon winner (2025)}
+\begin{itemize}
+\item Built a Streamlit app that predicts coffee quality with Random Forest regressor and classifier models, generates PDF reports and includes a Gemini chatbot (RAG with FAISS) over a technical guide.
+\item Now rebuilding it with leak-free validation: a “pre-cupping” model without sensory scores, de-duplicated datasets and validation by origin.
+\end{itemize}
+\ent{RetinoVisionAI}{EUREKA challenge · \href{https://github.com/mariomarroquin3/streamlit_app_v2}{github.com/mariomarroquin3/streamlit\_app\_v2}}
+\begin{itemize}
+\item Trained an EfficientNet-B3 classifier for diabetic retinopathy with augmentation, illumination normalization and stratified cross-validation; added Grad-CAM interpretability and a web app (PyTorch, Flask).
+\end{itemize}
+\ent{Financial data synthesizer (VAE)}{\href{https://github.com/mariomarroquin3/data_generator}{github.com/mariomarroquin3/data\_generator}}
+\begin{itemize}
+\item Built a Variational Autoencoder (PyTorch) that generates synthetic financial transactions for testing accounting software without exposing real data, with a Streamlit app and PCA validation (Code in Place final project).
+\end{itemize}
+\ent{VeriMine · multi-agent team (BoxLang AI Hackathon 2026)}{\href{https://github.com/mariomarroquin3/dataMiner}{github.com/mariomarroquin3/dataMiner}}
+\begin{itemize}
+\item Team of four; I built the agent architecture and backend: coordinator plus three agents, personal-data anonymization, read-only SQL/MCP and re-execution of the SQL behind each figure; extracted the module \href{https://github.com/mariomarroquin3/bx-datatools.}{github.com/mariomarroquin3/bx-datatools.}
+\item Mission runs as a BoxLang AI pipeline (coordinator, then structured-output step, then verification); every “fact” carries its SQL and is marked verified or failed, separate from interpretations; a compact mode cut a test mission from 30 to 19 LLM calls with the same result.
+\item The data agent also profiles and cleans tables, proposes SQL schemas, detects target leakage and exports a downloadable HTML report; accepts Excel, CSV, JSON and ZIP, with Salvadoran personal data (DUI, NIT, names, phones) pseudonymized before the model sees it.
+\end{itemize}
+\ent{Bitoo · voice AI agent that teaches Bitcoin (CUBO AI Challenge 2026)}{L4Labs, team of four}
+\begin{itemize}
+\item Co-developer of a voice-first agent (Tauri desktop app, animated character) running on a custom Node tool-calling harness with Claude and no agent framework: parallel tools with timeouts, deterministic guardrails after the model, auditable traces, 45 tools and 300+ automated tests.
+\item Retrieval-augmented answers over Bitcoin books (hybrid search on pgvector), encrypted per-user memory and receive-only Lightning payments.
+\end{itemize}
+\ent{Kerni · AI desktop pet for PC health (team project)}{\href{https://github.com/mariomarroquin3/kerni}{github.com/mariomarroquin3/kerni}}
+\begin{itemize}
+\item Co-built a Tauri app with a Claude-based agent that diagnoses CPU, memory, disk and processes and only proposes actions, which the user approves and which are validated twice (backend and Rust).
+\item Safety by design: the model never executes anything, Windows and security processes are protected, the backend listens only on localhost and the model key never reaches the app; works without a key (local rules) and supports Gemini, OpenRouter or Anthropic.
+\item Animated Rive character whose mood follows system load and battery, panic mode on sustained CPU above 95\% with the offending processes listed, and a Spanish-language chat grounded in the user’s real metrics.
+\end{itemize}
+\ent{The Lost Memory (CUBO\_ai The Game Studio hackathon)}{\href{https://github.com/CUBO-IA/the_lost_memory_nohemy_and_mario}{CUBO-IA/the\_lost\_memory\_nohemy\_and\_mario}}
+\begin{itemize}
+\item Team of two; two-player sci-fi escape room (TypeScript, Canvas 2D) where each room is a machine-learning concept, with real-time matches over WebSocket.
+\end{itemize}
+\ent{Satberse (CUBO+ Build Sprint 2026, Group 4)}{}
+\begin{itemize}
+\item Retro games portal where achievements earn simulated sats and the server, not the browser, decides which pay; Supabase accounts and Nostr login.
+\end{itemize}
+\ent{RFID access control (IoT)}{\href{https://github.com/mariomarroquin3/logger}{github.com/mariomarroquin3/logger}}
+\begin{itemize}
+\item Implemented an ESP32 + RFID system that validates cards against Firebase Realtime Database, drives entry/exit barriers with servo motors and logs every event; React/TypeScript dashboard with live statistics and Web Serial credential registration.
+\end{itemize}
+\ent{Data center monitoring (team project)}{\href{https://github.com/mariomarroquin3/modulo3.3}{github.com/mariomarroquin3/modulo3.3}}
+\begin{itemize}
+\item Set up Zabbix on an Ubuntu virtual machine to collect metrics from classmates’ computers; co-built a React report analyzing an interview with a Tier 4 data-center engineer under ISO 22237 and ISO 22301.
+\end{itemize}
+\ent{ERP for a maquila (TypeScript)}{\href{https://github.com/mariomarroquin3/ERP}{github.com/mariomarroquin3/ERP}}
+\begin{itemize}
+\item Building an ERP with inventory, invoicing, production control and reports as a technical baccalaureate project.
+\end{itemize}
+\ent{Synapse · Bank database (school team project)}{\href{https://github.com/mariomarroquin3/synapse_1}{github.com/mariomarroquin3/synapse\_1}}
+\begin{itemize}
+\item Designed the Access database around a double-entry ledger (symmetric accounting entries) and wrote queries and services in Python/pyodbc: atomic transfers, account-status rules, cards, roles; Streamlit; team of five.
+\end{itemize}
+\cvsec{Honors, leadership \& programs}
+\begin{itemize}
+\item Winner, first National Artificial Intelligence Hackathon (2025): coffee quality classification with a Random Forest model.
+\item Multiple wins in district and departmental public speaking contests.
+\item Mathematics olympiads, two consecutive years.
+\item Member, Cohere Labs Open Science Community and Google Developer Program; participant, ML Summer School 2026.
+\item In progress: GCI Global 2026 credit-risk competition (Matsuo Lab, University of Tokyo); Kaggle Enveda CASMI 2026; CUBO+ and CUBO\_ai; Stanford Probability for AI.
+\item Outstanding participation, Student Entrepreneurs Fair for Secondary Education, Western Region (2026), presenting Kerni.
+\item AWS ML Scholars program completed.
+\end{itemize}
+\cvsec{Certifications}
+\begin{itemize}
+\item AWS: ML Engineer Associate Curriculum Overview; Introduction to Machine Learning; SimuLearn Cloud Computing Fundamentals (2026).
+\item Superintelligence Bootcamp, Talent Academy (NVIDIA \& ASUS), 2026; AI Bootcamp, Ministry of Education of El Salvador, 40 h (2025).
+\item Stanford Code in Place (2026, Python).
+\item Cisco Introduction to Data Science (2026).
+\item Udacity AWS AI Practitioner Challenge (2026).
+\item Platzi: Linear Algebra for ML; Math Functions for Data Science and AI; Math Language and Notation; Math Fundamentals (2026).
+\item Google Developer Program badges: ML Crash Course (Linear and Logistic Regression), Gemini Enterprise Agent Ready, Google Cloud \& NVIDIA community member, Chrome DevTools, DOM Detective, Android Studio.
+\item Daxus LATAM: Power BI + AI Career Accelerator, 8 h (2026).
+\item Direct English, Intermediate (2024).
+\end{itemize}
+\cvsec{Skills \& languages}
+\textbf{Programming:} Python, SQL, LaTeX. Working knowledge with AI assistance: TypeScript, JavaScript/React, Java, VBA; learning R.\\
+\textbf{ML \& Data:} PyTorch, scikit-learn, LightGBM, XGBoost, CatBoost, statsmodels, arch, Pandas, NumPy, Matplotlib, Streamlit, Flask.\\
+\textbf{Analytics:} Power BI, SQL, Excel/VBA, Plotly, Altair.\\
+\textbf{Infrastructure \& IoT:} AWS (training), Zabbix, Ubuntu/Linux, virtual machines, Firebase, ESP32, RFID, Vercel, Supabase, Render.\\
+\textbf{Web:} Next.js, React, TypeScript, Flask, Git/GitHub.\\
+\textbf{AI-assisted engineering:} architecture and feature design with AI agents and MCP.\\
+\textbf{Areas:} Time series, hydrology, econometrics, financial risk, cryptography, linear algebra, statistics, machine learning, deep learning.\\
+\textbf{Languages:} Spanish (native); English (intermediate certificate 2024, advanced level in preparation).\\
+\end{document}
