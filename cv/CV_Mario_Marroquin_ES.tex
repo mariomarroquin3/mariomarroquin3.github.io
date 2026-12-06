@@ -1,0 +1,161 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage[top=1.3cm,bottom=1.2cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdftitle={CV Mario Alejandro Marroquín},pdfauthor={Mario Alejandro Marroquín}]{hyperref}
+\usepackage{microtype}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=2pt,parsep=0pt,label=\textbullet}
+\newcommand{\cvsec}[1]{\vspace{7pt}{\large\bfseries\MakeUppercase{#1}}\par\vspace{1pt}\hrule\vspace{4pt}}
+\newcommand{\ent}[2]{\vspace{3pt}\textbf{#1}\hfill #2\par}
+\newcommand{\sub}[2]{\textit{#1}\hfill\textit{#2}\par}
+\begin{document}
+\begin{center}
+{\Large\bfseries MARIO ALEJANDRO MARROQUÍN}\\[3pt]
+{\small El Salvador \,·\, mario.marroquin.2007@gmail.com \,·\, linkedin.com/in/mario-alejandro-marroquín-305a843a0}\\
+{\small \href{https://github.com/mariomarroquin3}{github.com/mariomarroquin3} \,·\, orcid.org/0009-0000-7244-1997 \,·\, Portafolio: \href{https://mariomarroquin3.github.io}{mariomarroquin3.github.io}}
+\end{center}
+Estudiante técnico salvadoreño enfocado en matemática aplicada, modelado cuantitativo, machine learning e ingeniería de IA. Experiencia desarrollando pipelines de investigación estadística, modelos de riesgo financiero, series de tiempo, sistemas multiagente y herramientas de automatización orientadas a producción, con impacto medible en flujos de trabajo reales.
+
+\cvsec{Educación}
+\ent{Complejo Educativo “Thomas Jefferson”}{El Salvador}
+\sub{Bachillerato Técnico en Infraestructura Tecnológica y Servicios Informáticos}{Finaliza en dic 2026}
+\begin{itemize}
+\item Notas de 10 y primer lugar cada año.
+\item Asignaturas: redes, sistemas operativos, seguridad informática y programación.
+\item Realicé una auditoría ISO 27001 a una cooperativa de ahorro y crédito: análisis de riesgos, revisión de controles de acceso y políticas, e informe de brechas.
+\end{itemize}
+\cvsec{Experiencia}
+\ent{Asistente de Contador, Automatización de Procesos}{Feb 2026 – Presente}
+\sub{J \& C Contadores y Auditores (firma contable y de auditoría), El Salvador}{}
+\begin{itemize}
+\item Desarrollé Partidas DTE (suite BookiFi), una app de escritorio que lee identificadores de partidas contables (PDF) y une las facturas electrónicas correspondientes en un solo archivo, reduciendo una tarea de toda una tarde (\textasciitilde{}4 horas) a menos de 1 minuto (más de 99 \% más rápido), cada mes para varios clientes.
+\item Desarrollé DTE Joiner, una segunda herramienta que lee el Libro de Compras (Excel) y ensambla los PDF de las facturas en el orden del libro, con progreso reanudable, alertas de facturas faltantes y bitácora; reducción similar (\textasciitilde{}4 horas a menos de 1 minuto).
+\item Desarrollé un asistente de facturas DTE (extensión del navegador y app de escritorio) que mantiene una lista de clientes extraída de facturas en PDF y autocompleta el receptor en el portal de Hacienda, ahorrando un 70\% del tiempo (estimado).
+\item Programé macros en Excel/VBA que generan planillas y partidas contables con verificación de cuadre, ahorrando un estimado de 30 a 40 \% del tiempo de planilla.
+\item Automaticé la extracción, limpieza y validación de datos financieros con Python.
+\item Colaboré en la implementación de un ERP para una empresa maquiladora (inventario, facturación, control de producción y reportes).
+\end{itemize}
+\ent{Instructor de Matemáticas, Servicio Social}{200 horas}
+\begin{itemize}
+\item Impartí clases de matemáticas, incluso a grados superiores al mío.
+\end{itemize}
+\cvsec{Investigación y proyectos}
+\ent{Río Lempa · Pronóstico del caudal diario (1940–2026)}{\href{https://github.com/mariomarroquin3/hydrology-analysis}{github.com/mariomarroquin3/hydrology-analysis}}
+\begin{itemize}
+\item Analicé 31,742 días de caudal diario estimado (GEOGloWS v2) del bajo Lempa y comparé ARIMA, GRU, LSTM, LightGBM, un stacking y un MS-GARCH de dos regímenes (implementado a mano con filtro de Hamilton y numba) a 1, 3 y 7 días, con entrenamiento 1940–2015, prueba 2016–2026 y k-fold agrupado.
+\item La lluvia (ERA5) como variable explicativa bajó el error de log(q) a 3 días de 0.44 a 0.33 y subió el NSE de 0.58 a 0.73; a 7 días ningún modelo basta sin lluvia pronosticada.
+\item Evalué falsos positivos y negativos con costos asimétricos, ablaciones de variables, interpretación del modelo, curtosis y efecto de ENSO; redacté una guía de estudio, una presentación y la documentación en PDF. Todo es un producto de modelo, sin aforos, y el reporte lo dice.
+\end{itemize}
+\ent{CryptoRisk}{\href{https://github.com/mariomarroquin3/cryptorisk}{github.com/mariomarroquin3/cryptorisk}}
+\begin{itemize}
+\item Comparé más de 20 modelos de volatilidad y riesgo de cola (familia GARCH, HAR, CAViaR, MS-GARCH, RF-QR, LSTM) para VaR y Expected Shortfall a 1 día en BTC y ETH con protocolo walk-forward de 500 días; evaluados con pruebas de Kupiec, Christoffersen, Dynamic Quantile, Acerbi-Szekely, FZO, Diebold-Mariano y MCS.
+\item Publiqué un dashboard en línea (Next.js, React, Recharts) en \href{https://cryptorisk-mauve.vercel.app}{cryptorisk-mauve.vercel.app}.
+\item Redacté la metodología en LaTeX; hallazgos: Realized-GARCH y CAViaR lideran el ranking FZO y MS-GARCH no identifica regímenes estables con una ventana de 500 días.
+\end{itemize}
+\ent{Entropy Arena}{\href{https://github.com/mariomarroquin3/entropy-arena}{github.com/mariomarroquin3/entropy-arena}}
+\begin{itemize}
+\item Diseñé un framework para comparar fuentes de aleatoriedad en la generación de claves criptográficas (BIP39/32/48/67, multisig 2-de-3 y 3-de-5), separando calidad estadística (NIST SP 800-22) de entropía real (NIST SP 800-90B); recuperé el estado de MT19937 en 0.02 s y el de RANDU en 0.26 s.
+\end{itemize}
+\ent{Violencia, Instituciones y Crecimiento}{\href{https://github.com/mariomarroquin3/data_analyzer}{github.com/mariomarroquin3/data\_analyzer}}
+\begin{itemize}
+\item Construí un pipeline reproducible de efectos fijos sobre 8 países (2000–2024) con inferencia para pocos clusters (wild cluster bootstrap, CR2, Driscoll-Kraay), diagnósticos y triangulación con ML.
+\end{itemize}
+\ent{GCI Global 2026 · Riesgo de impago Home Credit}{Matsuo Lab, Univ. de Tokio · \href{https://github.com/mariomarroquin3/gci_home_credit}{github.com/mariomarroquin3/gci\_home\_credit}}
+\begin{itemize}
+\item Predicción de impago (ROC-AUC) sobre 171 mil solicitudes con 8\% de positivos: blend de LightGBM, CatBoost y XGBoost ajustados con Optuna, promedio de semillas, target encoding fuera de muestra e indicadores de nulos; el AUC fuera de muestra subió de 0.758 (línea base) a cerca de 0.764, con una rama y un resultado documentado por experimento, incluidos los negativos. Competencia en curso.
+\end{itemize}
+\ent{GCI 2026 · Churn en telecomunicaciones (proyecto final)}{}
+\begin{itemize}
+\item XGBoost que ordena a los clientes por riesgo de abandono (ROC-AUC de 0.70 en prueba, señal débil por cliente) y una propuesta de renovación de equipos con modelo de ROI explícito y plan de piloto A/B.
+\end{itemize}
+\ent{Grainy · Predicción de calidad de café}{Ganador Hackathon Nacional de IA (2025)}
+\begin{itemize}
+\item Construí una app en Streamlit que predice la calidad del café con modelos Random Forest de regresión y clasificación, genera reportes en PDF e incluye un chatbot con Gemini (RAG con FAISS) sobre una guía técnica.
+\item La reconstruyo con validación sin fuga de datos: un modelo “antes de catar” sin puntajes sensoriales, conjuntos sin duplicados y validación por origen.
+\end{itemize}
+\ent{RetinoVisionAI}{Desafío EUREKA · \href{https://github.com/mariomarroquin3/streamlit_app_v2}{github.com/mariomarroquin3/streamlit\_app\_v2}}
+\begin{itemize}
+\item Entrené un clasificador EfficientNet-B3 de retinopatía diabética con augmentation, normalización de iluminación y validación cruzada estratificada; agregué interpretabilidad con Grad-CAM y una app web (PyTorch, Flask).
+\end{itemize}
+\ent{Sintetizador de datos financieros (VAE)}{\href{https://github.com/mariomarroquin3/data_generator}{github.com/mariomarroquin3/data\_generator}}
+\begin{itemize}
+\item Construí un Variational Autoencoder (PyTorch) que genera transacciones financieras sintéticas para probar software contable sin exponer datos reales, con una app en Streamlit y validación por PCA (proyecto final de Code in Place).
+\end{itemize}
+\ent{VeriMine · equipo multiagente (Hackathon BoxLang AI 2026)}{\href{https://github.com/mariomarroquin3/dataMiner}{github.com/mariomarroquin3/dataMiner}}
+\begin{itemize}
+\item Equipo de cuatro; construí la arquitectura de agentes y el backend: coordinador y tres agentes, anonimización de datos personales, SQL de solo lectura/MCP y reejecución del SQL de cada cifra; extraje el módulo \href{https://github.com/mariomarroquin3/bx-datatools.}{github.com/mariomarroquin3/bx-datatools.}
+\item La misión corre como un pipeline de BoxLang AI (coordinador, paso de salida estructurada y verificación); cada “hecho” lleva su SQL y sale verificado o fallido, separado de las interpretaciones; un modo compacto bajó una misión de prueba de 30 a 19 llamadas al LLM con el mismo resultado.
+\item El agente de datos también perfila y limpia tablas, propone esquemas SQL, detecta fuga del objetivo y exporta un informe HTML descargable; acepta Excel, CSV, JSON y ZIP, con datos personales salvadoreños (DUI, NIT, nombres, teléfonos) pseudonimizados antes de llegar al modelo.
+\end{itemize}
+\ent{Bitoo · agente de IA por voz que enseña Bitcoin (CUBO AI Challenge 2026)}{L4Labs, equipo de cuatro}
+\begin{itemize}
+\item Co-desarrollador de un agente de voz (app de escritorio Tauri con personaje animado) sobre un harness propio de tool calling en Node con Claude, sin framework de agentes: herramientas en paralelo con límite de tiempo, reglas deterministas tras el modelo, trazas auditables, 45 herramientas y más de 300 pruebas automáticas.
+\item Respuestas con recuperación sobre libros de Bitcoin (búsqueda híbrida en pgvector), memoria cifrada por usuario y cobros por Lightning solo de recepción.
+\end{itemize}
+\ent{Kerni · mascota de escritorio con IA para la salud del PC (proyecto en equipo)}{\href{https://github.com/mariomarroquin3/kerni}{github.com/mariomarroquin3/kerni}}
+\begin{itemize}
+\item Co-construí una app Tauri con un agente basado en Claude que diagnostica CPU, memoria, disco y procesos y solo propone acciones, que el usuario aprueba y se validan dos veces (backend y Rust).
+\item Seguridad por diseño: el modelo nunca ejecuta nada, los procesos de Windows y de seguridad están protegidos, el backend escucha solo en localhost y la llave del modelo nunca llega a la app; funciona sin llave (reglas locales) y admite Gemini, OpenRouter o Anthropic.
+\item Personaje animado en Rive cuyo ánimo sigue la carga del sistema y la batería, modo pánico con CPU sostenida sobre 95\% mostrando los procesos responsables, y un chat en español basado en las métricas reales del usuario.
+\end{itemize}
+\ent{El Rescate del Contexto (hackathon CUBO\_ai The Game Studio)}{\href{https://github.com/CUBO-IA/the_lost_memory_nohemy_and_mario}{CUBO-IA/the\_lost\_memory\_nohemy\_and\_mario}}
+\begin{itemize}
+\item Equipo de dos; escape room de ciencia ficción para dos jugadores (TypeScript, Canvas 2D) donde cada sala es un concepto de machine learning, con partidas en tiempo real por WebSocket.
+\end{itemize}
+\ent{Satberse (CUBO+ Build Sprint 2026, Grupo 4)}{}
+\begin{itemize}
+\item Portal de juegos retro donde los logros suman sats simulados y el servidor, no el navegador, decide cuáles pagan; cuentas en Supabase e inicio de sesión con Nostr.
+\end{itemize}
+\ent{Control de acceso con RFID (IoT)}{\href{https://github.com/mariomarroquin3/logger}{github.com/mariomarroquin3/logger}}
+\begin{itemize}
+\item Implementé un sistema ESP32 + RFID que valida tarjetas contra Firebase Realtime Database, controla barreras de entrada y salida con servomotores y registra cada evento; panel en React/TypeScript con estadísticas en vivo y registro de credenciales por Web Serial.
+\end{itemize}
+\ent{Monitoreo de un centro de datos (proyecto en equipo)}{\href{https://github.com/mariomarroquin3/modulo3.3}{github.com/mariomarroquin3/modulo3.3}}
+\begin{itemize}
+\item Configuré Zabbix en una máquina virtual Ubuntu para recolectar métricas de los equipos de mis compañeros; co-construí un reporte en React con el análisis de una entrevista a un ingeniero de un centro de datos Tier 4 bajo ISO 22237 e ISO 22301.
+\end{itemize}
+\ent{ERP para maquila (TypeScript)}{\href{https://github.com/mariomarroquin3/ERP}{github.com/mariomarroquin3/ERP}}
+\begin{itemize}
+\item Construyo un ERP con inventario, facturación, control de producción y reportes como proyecto del bachillerato técnico.
+\end{itemize}
+\ent{Synapse · Base de datos de un banco (proyecto escolar en equipo)}{\href{https://github.com/mariomarroquin3/synapse_1}{github.com/mariomarroquin3/synapse\_1}}
+\begin{itemize}
+\item Diseñé la base de datos en Access con un ledger de partida doble (asientos simétricos) y escribí consultas y servicios en Python/pyodbc (transferencias atómicas, reglas por estado de cuenta, tarjetas, roles); Streamlit; equipo de cinco.
+\end{itemize}
+\cvsec{Logros, liderazgo y programas}
+\begin{itemize}
+\item Ganador del Primer Hackathon Nacional de IA (2025): clasificación de calidad de café con un modelo Random Forest.
+\item Múltiples victorias en concursos de oratoria distritales y departamentales.
+\item Olimpiadas de matemáticas, dos años consecutivos.
+\item Miembro de la Cohere Labs Open Science Community y del Google Developer Program; participante del ML Summer School 2026.
+\item En curso: competencia de riesgo de crédito GCI Global 2026 (Matsuo Lab, Universidad de Tokio); Kaggle Enveda CASMI 2026; CUBO+ y CUBO\_ai; Stanford Probability for AI.
+\item Destacada participación en la Feria de Estudiantes Emprendedores de Educación Media, Región Occidental (2026), presentando Kerni.
+\item Programa AWS ML Scholars completado.
+\end{itemize}
+\cvsec{Certificaciones}
+\begin{itemize}
+\item AWS: ML Engineer Associate Curriculum Overview; Introducción al Machine Learning; SimuLearn Conceptos básicos de la nube (2026).
+\item Superintelligence Bootcamp, Talent Academy (NVIDIA y ASUS), 2026; Bootcamp de IA, Ministerio de Educación, 40 h (2025).
+\item Stanford Code in Place (2026, Python).
+\item Cisco Introduction to Data Science (2026).
+\item Udacity AWS AI Practitioner Challenge (2026).
+\item Platzi: Álgebra Lineal para ML; Funciones para Data Science e IA; Lenguaje y Notación Matemática; Fundamentos (2026).
+\item Insignias del Google Developer Program: ML Crash Course (Regresión lineal y logística), Gemini Enterprise Agent Ready, Google Cloud \& NVIDIA community member, Chrome DevTools, DOM Detective, Android Studio.
+\item Daxus LATAM: Acelerador de Carrera Power BI + IA, 8 h (2026).
+\item Direct English, nivel Intermedio (2024).
+\end{itemize}
+\cvsec{Habilidades e idiomas}
+\textbf{Programación:} Python, SQL, LaTeX. Conocimiento práctico con asistencia de IA: TypeScript, JavaScript/React, Java, VBA; aprendiendo R.\\
+\textbf{ML y Datos:} PyTorch, scikit-learn, LightGBM, XGBoost, CatBoost, statsmodels, arch, Pandas, NumPy, Matplotlib, Streamlit, Flask.\\
+\textbf{Analítica:} Power BI, SQL, Excel/VBA, Plotly, Altair.\\
+\textbf{Infraestructura e IoT:} AWS (formación), Zabbix, Ubuntu/Linux, máquinas virtuales, Firebase, ESP32, RFID, Vercel, Supabase, Render.\\
+\textbf{Web:} Next.js, React, TypeScript, Flask, Git/GitHub.\\
+\textbf{Ingeniería asistida por IA:} diseño de arquitectura y de funcionalidades con agentes de IA y MCP.\\
+\textbf{Áreas:} Series temporales, hidrología, econometría, riesgo financiero, criptografía, álgebra lineal, estadística, machine learning, deep learning.\\
+\textbf{Idiomas:} Español (nativo); inglés (certificado intermedio 2024, nivel avanzado en preparación).\\
+\end{document}
