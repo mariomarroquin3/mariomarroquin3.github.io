@@ -431,7 +431,7 @@ Prepare CryptoRisk, Entropy Arena and the security/institutions paper (37-page m
 Competing
 
 ### trayectoria.023
-Aim for a <b>standout result in GCI World</b> (Matsuo Lab, University of Tokyo), the biggest goal of the year.
+Keep competing in <b>Enveda CASMI</b> (Kaggle), identifying molecules from mass spectra.
 
 ### programas.001
 Programs and <em>courses</em>
@@ -465,7 +465,7 @@ Artificial intelligence
 Foundations of ML and neural networks.
 
 ### programas.019
-Three-month online course in AI, ML and Data Science, with emphasis on time series, supervised learning, feature engineering and SQL. I am now in its credit-risk competition (default prediction, ROC-AUC metric) and in its final project on customer churn in telecommunications.
+Three-month online course in AI, ML and Data Science, with emphasis on time series, supervised learning, feature engineering and SQL. I took part in its credit-risk competition (default prediction, ROC-AUC metric) and in its final project on customer churn in telecommunications.
 
 ### programas.023
 Solid foundation in machine learning: preprocessing, training, evaluation and deployment.
@@ -1007,7 +1007,7 @@ Cooperative sci-fi escape room for two players, one per world, where every room 
 GCI 2026 · Credit risk
 
 ### proyectos.159
-Competition of the GCI course (Matsuo Lab, University of Tokyo): predict default probability in Home Credit Default Risk, scored by ROC-AUC. Pipeline with stratified cross-validation and out-of-fold predictions to avoid leakage, structural features and a 24-page mathematical guide explaining each tool. In progress.
+Competition of the GCI course (Matsuo Lab, University of Tokyo): predict default probability in Home Credit Default Risk, scored by ROC-AUC. Pipeline with stratified cross-validation and out-of-fold predictions to avoid leakage, structural features and a 24-page mathematical guide explaining each tool. Competition completed.
 
 ### programas.032
 View competition <span>↗</span>
@@ -1016,7 +1016,7 @@ View competition <span>↗</span>
 GCI 2026 · Telecom churn
 
 ### proyectos.161
-Final project of the GCI course: a business proposal for an anonymous mobile operator (about 100k customers). An XGBoost model ranks customers by churn risk (0.70 ROC-AUC on the test set; the per-customer signal is weak, so it is used to prioritize, not to decide case by case) and a device-refresh program with an explicit ROI model and an A/B pilot plan. Due on November 28, 2026.
+Final project of the GCI course: a business proposal for an anonymous mobile operator (about 100k customers). An XGBoost model ranks customers by churn risk (0.70 ROC-AUC on the test set; the per-customer signal is weak, so it is used to prioritize, not to decide case by case) and a device-refresh program with an explicit ROI model and an A/B pilot plan. Project completed.
 
 ### subnav.011
 Lempa River
@@ -1050,3 +1050,6 @@ Daily streamflow estimated by GEOGloWS v2 for the lower Lempa, with rainfall fro
 
 ### lempa.010
 Project code <span>↗</span>
+
+### programas.016
+Completed
