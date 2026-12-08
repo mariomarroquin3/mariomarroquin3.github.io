@@ -16,7 +16,7 @@ from content import CV  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(__file__).resolve().parent
-LINK = re.compile(r"(github\.com/[\w\-./]+|CUBO-IA/[\w\-]+|[\w\-]+\.vercel\.app)")
+LINK = re.compile(r"(github\.com/[\w\-./]+|CUBO-IA/[\w\-]+|[\w\-]+\.vercel\.app|ssrn\.com/abstract=7762480)")
 
 
 def esc(s):
@@ -33,6 +33,8 @@ def txt(s):
     for i, p in enumerate(parts):
         if i % 2 == 1:
             url = p if not p.startswith("CUBO-IA/") else "github.com/" + p
+            if p.startswith("ssrn.com/"):
+                url = "papers.ssrn.com/sol3/papers.cfm?abstract_id=7762480"
             out.append("\\href{https://%s}{%s}" % (url.replace("%", "\\%"), esc(p)))
         else:
             out.append(esc(p))
