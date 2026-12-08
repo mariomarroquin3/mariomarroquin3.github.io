@@ -230,7 +230,7 @@ menos tiempo en una tarea mensual de conciliación de facturas (~4h a menos de 1
 certificados e insignias en IA, datos, matemáticas, programación e investigación
 
 ### sobre-mi.010
-artículos: 1 enviado a SSRN (en revisión) y 2 en preparación para arXiv
+artículos en preparación para arXiv
 
 ### proyectos.001
 Proyectos de <em>investigación</em>
@@ -596,7 +596,7 @@ Violencia, instituciones y crecimiento en América Latina
 ¿Afecta la violencia al crecimiento a través de las instituciones y la inversión, y cuánto depende la respuesta de las decisiones del análisis?
 
 ### proyectos.113
-Paper de 37 páginas, enviado a SSRN y en revisión. Con un panel de 18 países (2000–2024), la cadena violencia → instituciones → inversión extranjera → crecimiento resulta frágil: vínculos significativos con 11 países dejan de serlo con 18, aunque el resultado refleja más falta de potencia que ausencia de un vínculo. El Salvador es la excepción más notable, según un control sintético. Son asociaciones con efectos fijos, no estimaciones causales.
+Manuscrito de 37 páginas, en preparación. Con un panel de 18 países (2000–2024), la cadena violencia → instituciones → inversión extranjera → crecimiento resulta frágil: vínculos significativos con 11 países dejan de serlo con 18, aunque el resultado refleja más falta de potencia que ausencia de un vínculo. El Salvador es la excepción más notable, según un control sintético. Son asociaciones con efectos fijos, no estimaciones causales.
 
 ### proyectos.114
 Resumen
@@ -749,7 +749,7 @@ Seguir cursando <b>Probability for AI</b> de Stanford (en curso) para reforzar m
 Publicando
 
 ### trayectoria.021
-Preparar CryptoRisk y Entropy Arena para arXiv, con sus documentos en LaTeX.
+Preparar CryptoRisk, Entropy Arena y el paper de seguridad e instituciones (manuscrito de 37 páginas) para arXiv, con sus documentos en LaTeX.
 
 ### trayectoria.022
 Compitiendo
@@ -1662,7 +1662,3 @@ Caudal diario estimado por GEOGloWS v2 para el tramo bajo del Lempa, con lluvia 
 
 ### lempa.010
 Código del proyecto <span>↗</span>
-
-### paper.001
-Paper en SSRN (en revisión) <span>↗</span>
-
