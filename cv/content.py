@@ -14,7 +14,7 @@ ES = {
         {"title": "Educación", "kind": "entries", "items": [
             {"t": "Complejo Educativo “Thomas Jefferson”", "m": "El Salvador",
              "s": ("Bachillerato Técnico en Infraestructura Tecnológica y Servicios Informáticos", "Finaliza en dic 2026"),
-             "b": ["Notas de 10 y primer lugar cada año.",
+             "b": ["Notas de 10/10 y primer lugar cada año.",
                    "Asignaturas: redes, sistemas operativos, seguridad informática y programación.",
                    "Realicé una auditoría ISO 27001 a una cooperativa de ahorro y crédito: análisis de riesgos, revisión de controles de acceso y políticas, e informe de brechas."]},
         ]},
@@ -123,7 +123,7 @@ EN = {
         {"title": "Education", "kind": "entries", "items": [
             {"t": "Complejo Educativo “Thomas Jefferson”", "m": "El Salvador",
              "s": ("Technical Baccalaureate in Technology Infrastructure and IT Services", "Expected Dec 2026"),
-             "b": ["Straight-10 grades and first place in class every year.",
+             "b": ["Straight 10/10 grades and first place in class every year.",
                    "Coursework: networks, operating systems, information security and programming.",
                    "Conducted an ISO 27001 audit of a savings and credit cooperative: risk analysis, access-control and policy review, and a gap report."]},
         ]},
