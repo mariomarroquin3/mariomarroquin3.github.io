@@ -119,7 +119,7 @@ less time on a recurring monthly invoice-reconciliation task (~4h to under 1 min
 certificates and badges in AI, data, mathematics, programming and research
 
 ### sobre-mi.010
-papers: 1 published on SSRN and 2 in preparation for arXiv
+papers: 1 submitted to SSRN (under review) and 2 in preparation for arXiv
 
 ### proyectos.001
 <em>Research</em> projects
@@ -314,10 +314,10 @@ Violence, institutions and growth in Latin America
 Does violence affect growth through institutions and investment, and how much does the answer depend on analytic choices?
 
 ### proyectos.113
-35-page paper published on SSRN. On an 18-country panel (2000–2024), the chain violence → institutions → foreign investment → growth turns out to be fragile: links that are significant with 11 countries are not with 18. El Salvador is the notable exception, according to a synthetic control. These are fixed-effects associations, not causal estimates.
+37-page paper, submitted to SSRN and under review. On an 18-country panel (2000–2024), the chain violence → institutions → foreign investment → growth turns out to be fragile: links that are significant with 11 countries are not with 18, although the result reflects power more than absence of a link. El Salvador is the notable exception, according to a synthetic control. These are fixed-effects associations, not causal estimates.
 
 ### proyectos.115
-It uses a panel of 18 Latin American and Caribbean countries (2000–2024), chosen by a coverage rule fixed in advance, with two-way fixed effects and few-cluster inference (wild cluster bootstrap, CR2, Driscoll-Kraay). Results depend on how the governance indicators (WGI) are combined: between 14% and 24% of the 63 possible indices are significant, and they are perceptions whose margin of error is of the same order as the variation the models use. For El Salvador, a synthetic control puts its 2024 voice-and-accountability score 10.3 points below its counterfactual, the largest gap among the 18 countries (placebo p = 0.056). Two patterns survive: higher lagged violence is associated with a lower upper tail of growth, and homicides and income per capita are cointegrated. A scan of 72 lagged links leaves a single survivor and no chain, and graph neural networks add no out-of-sample information. All results are associations, not causal estimates.
+It uses a panel of 18 Latin American and Caribbean countries (2000–2024), chosen by a coverage rule fixed in advance, with two-way fixed effects and few-cluster inference (wild cluster bootstrap, CR2, Driscoll-Kraay). Results depend on how the governance indicators (WGI) are combined: between 14% and 24% of the 63 possible indices are significant, and they are perceptions whose margin of error is 0.93 times the variation the models use. For El Salvador, a synthetic control puts its 2024 voice-and-accountability score 10.3 points below its counterfactual, the largest gap among the 18 countries (placebo p = 0.056, the minimum attainable). Two patterns survive: higher lagged violence is associated with a lower upper tail of growth, and homicides and income per capita are cointegrated. A scan of 72 lagged links leaves a single survivor and no chain, and graph neural networks add no out-of-sample information. Repeating the scan on 154 economies since 1980 finds violence → institutions at three lags, so the 18-country result reflects power more than absence of a link. All results are associations under fixed effects, not causal estimates.
 
 ### proyectos.118
 Panel data
@@ -1052,4 +1052,5 @@ Daily streamflow estimated by GEOGloWS v2 for the lower Lempa, with rainfall fro
 Project code <span>↗</span>
 
 ### paper.001
-Paper on SSRN <span>↗</span>
+Paper on SSRN (under review) <span>↗</span>
+
