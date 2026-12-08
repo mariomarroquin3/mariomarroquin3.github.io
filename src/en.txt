@@ -377,7 +377,7 @@ Experience
 Feb 2026 — Present
 
 ### trayectoria.005
-Accounting assistant · Process automation
+Accounting assistant · Process automation (part-time)
 
 ### trayectoria.006
 <a class="inline-link" href="https://github.com/mariomarroquin3/partidas_dte" rel="noopener" target="_blank">Partidas DTE</a>: desktop app that reads the identifiers of an accounting entry (PDF) and merges the matching electronic invoices into a single file. A task that took a whole afternoon (~4 hours) now takes under a minute, every month and for several clients.

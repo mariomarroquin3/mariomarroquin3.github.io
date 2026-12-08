@@ -19,7 +19,7 @@ ES = {
                    "Realicé una auditoría ISO 27001 a una cooperativa de ahorro y crédito: análisis de riesgos, revisión de controles de acceso y políticas, e informe de brechas."]},
         ]},
         {"title": "Experiencia", "kind": "entries", "items": [
-            {"t": "Asistente de Contador, Automatización de Procesos", "m": "Feb 2026 – Presente",
+            {"t": "Asistente de Contador, Automatización de Procesos (tiempo parcial)", "m": "Feb 2026 – Presente",
              "s": ("J & C Contadores y Auditores (firma contable y de auditoría), El Salvador", ""),
              "b": ["Desarrollé Partidas DTE (suite BookiFi), una app de escritorio que lee identificadores de partidas contables (PDF) y une las facturas electrónicas correspondientes en un solo archivo, reduciendo una tarea de toda una tarde (~4 horas) a menos de 1 minuto (más de 99 % más rápido), cada mes para varios clientes.",
                    "Desarrollé DTE Joiner, una segunda herramienta que lee el Libro de Compras (Excel) y ensambla los PDF de las facturas en el orden del libro, con progreso reanudable, alertas de facturas faltantes y bitácora; reducción similar (~4 horas a menos de 1 minuto).",
@@ -128,7 +128,7 @@ EN = {
                    "Conducted an ISO 27001 audit of a savings and credit cooperative: risk analysis, access-control and policy review, and a gap report."]},
         ]},
         {"title": "Experience", "kind": "entries", "items": [
-            {"t": "Accounting Assistant, Process Automation", "m": "Feb 2026 – Present",
+            {"t": "Accounting Assistant, Process Automation (part-time)", "m": "Feb 2026 – Present",
              "s": ("J & C Contadores y Auditores (accounting and audit firm), El Salvador", ""),
              "b": ["Built Partidas DTE (BookiFi suite), a desktop app that reads identifiers from accounting entries (PDF) and merges the matching electronic invoices into one file, cutting a task that took a full afternoon (~4 hours) to under 1 minute (over 99% faster), recurring monthly across multiple clients.",
                    "Built DTE Joiner, a second tool that reads the purchases ledger (Excel) and assembles the matching invoice PDFs in ledger order, with resumable progress, missing-invoice alerts and an audit log; similar reduction (~4 hours to under 1 minute).",
