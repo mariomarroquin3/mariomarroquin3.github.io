@@ -119,7 +119,7 @@ less time on a recurring monthly invoice-reconciliation task (~4h to under 1 min
 certificates and badges in AI, data, mathematics, programming and research
 
 ### sobre-mi.010
-papers in preparation for arXiv
+papers: 1 published on SSRN and 2 in preparation for arXiv
 
 ### proyectos.001
 <em>Research</em> projects
@@ -308,16 +308,16 @@ Risk analysis
 Access controls
 
 ### proyectos.111
-Security and economic growth in Central America
+Violence, institutions and growth in Latin America
 
 ### proyectos.112
-Does violence affect growth through institutions and investment?
+Does violence affect growth through institutions and investment, and how much does the answer depend on analytic choices?
 
 ### proyectos.113
-Studies whether violence affects growth through institutional quality and foreign direct investment in Central America, Colombia and the Dominican Republic (2000–2024). A reproducible fixed-effects pipeline with inference robust to few clusters, plus an ML layer for triangulation.
+35-page paper published on SSRN. On an 18-country panel (2000–2024), the chain violence → institutions → foreign investment → growth turns out to be fragile: links that are significant with 11 countries are not with 18. El Salvador is the notable exception, according to a synthetic control. These are fixed-effects associations, not causal estimates.
 
 ### proyectos.115
-Analyzes whether violence (homicides) deteriorates institutional quality (WGI) and, through that channel, foreign investment and growth, in 8 countries of Central America, Colombia and the Dominican Republic between 2000 and 2024. It uses two-way fixed effects with few-cluster inference (wild cluster bootstrap, CR2, Driscoll-Kraay), diagnostics and ML as triangulation. It is still under methodological review and makes no causal claim.
+It uses a panel of 18 Latin American and Caribbean countries (2000–2024), chosen by a coverage rule fixed in advance, with two-way fixed effects and few-cluster inference (wild cluster bootstrap, CR2, Driscoll-Kraay). Results depend on how the governance indicators (WGI) are combined: between 14% and 24% of the 63 possible indices are significant, and they are perceptions whose margin of error is of the same order as the variation the models use. For El Salvador, a synthetic control puts its 2024 voice-and-accountability score 10.3 points below its counterfactual, the largest gap among the 18 countries (placebo p = 0.056). Two patterns survive: higher lagged violence is associated with a lower upper tail of growth, and homicides and income per capita are cointegrated. A scan of 72 lagged links leaves a single survivor and no chain, and graph neural networks add no out-of-sample information. All results are associations, not causal estimates.
 
 ### proyectos.118
 Panel data
@@ -425,7 +425,7 @@ Keep taking Stanford's <b>Probability for AI</b> (ongoing) to strengthen my foun
 Publishing
 
 ### trayectoria.021
-Prepare CryptoRisk, Entropy Arena and the security/institutions paper (10-page draft) for arXiv, with their LaTeX write-ups.
+Prepare CryptoRisk and Entropy Arena for arXiv, with their LaTeX write-ups.
 
 ### trayectoria.022
 Competing
@@ -1050,3 +1050,6 @@ Daily streamflow estimated by GEOGloWS v2 for the lower Lempa, with rainfall fro
 
 ### lempa.010
 Project code <span>↗</span>
+
+### paper.001
+Paper on SSRN <span>↗</span>

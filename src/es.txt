@@ -230,7 +230,7 @@ menos tiempo en una tarea mensual de conciliación de facturas (~4h a menos de 1
 certificados e insignias en IA, datos, matemáticas, programación e investigación
 
 ### sobre-mi.010
-artículos en preparación para arXiv
+artículos: 1 publicado en SSRN y 2 en preparación para arXiv
 
 ### proyectos.001
 Proyectos de <em>investigación</em>
@@ -590,19 +590,19 @@ Análisis de riesgos
 Controles de acceso
 
 ### proyectos.111
-Seguridad y crecimiento económico en Centroamérica
+Violencia, instituciones y crecimiento en América Latina
 
 ### proyectos.112
-¿Afecta la violencia al crecimiento a través de las instituciones y la inversión?
+¿Afecta la violencia al crecimiento a través de las instituciones y la inversión, y cuánto depende la respuesta de las decisiones del análisis?
 
 ### proyectos.113
-Estudia si la violencia afecta el crecimiento a través de la calidad institucional y la inversión extranjera en Centroamérica, Colombia y República Dominicana (2000–2024). Pipeline reproducible de efectos fijos con inferencia robusta para pocos clusters, más una capa de ML como triangulación.
+Paper de 35 páginas publicado en SSRN. Con un panel de 18 países (2000–2024), la cadena violencia → instituciones → inversión extranjera → crecimiento resulta frágil: vínculos significativos con 11 países dejan de serlo con 18. El Salvador es la excepción más notable, según un control sintético. Son asociaciones con efectos fijos, no estimaciones causales.
 
 ### proyectos.114
 Resumen
 
 ### proyectos.115
-Analiza si la violencia (homicidios) deteriora la calidad institucional (WGI) y, por esa vía, la inversión extranjera y el crecimiento, en 8 países de Centroamérica, Colombia y República Dominicana entre 2000 y 2024. Usa efectos fijos de dos vías con inferencia para pocos clusters (wild cluster bootstrap, CR2, Driscoll-Kraay), diagnósticos y ML como triangulación. Sigue en revisión metodológica y no afirma causalidad.
+Usa un panel de 18 países de América Latina y el Caribe (2000–2024), elegidos con una regla de cobertura fijada de antemano, con efectos fijos de dos vías e inferencia para pocos clusters (wild cluster bootstrap, CR2, Driscoll-Kraay). Los resultados dependen de cómo se combinan los indicadores de gobernanza (WGI): entre el 14 % y el 24 % de los 63 índices posibles salen significativos, y son percepciones con un margen de error del mismo orden que la variación que usan los modelos. Para El Salvador, un control sintético ubica su indicador de voz y rendición de cuentas de 2024 10.3 puntos por debajo de su contrafactual, la mayor brecha entre los 18 países (p de placebo 0.056). Dos patrones se sostienen: más violencia rezagada se asocia con una cola superior de crecimiento más baja, y homicidios e ingreso per cápita están cointegrados. Una búsqueda de 72 vínculos rezagados deja uno solo y ninguna cadena, y las redes neuronales de grafos no aportan información fuera de muestra. Todo son asociaciones, no efectos causales.
 
 ### proyectos.116
 Python
@@ -749,7 +749,7 @@ Seguir cursando <b>Probability for AI</b> de Stanford (en curso) para reforzar m
 Publicando
 
 ### trayectoria.021
-Preparar CryptoRisk, Entropy Arena y el paper de seguridad e instituciones (primer borrador de 10 páginas) para arXiv, con sus documentos en LaTeX.
+Preparar CryptoRisk y Entropy Arena para arXiv, con sus documentos en LaTeX.
 
 ### trayectoria.022
 Compitiendo
@@ -1662,3 +1662,6 @@ Caudal diario estimado por GEOGloWS v2 para el tramo bajo del Lempa, con lluvia 
 
 ### lempa.010
 Código del proyecto <span>↗</span>
+
+### paper.001
+Paper en SSRN <span>↗</span>
