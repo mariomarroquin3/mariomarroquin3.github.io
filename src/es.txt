@@ -740,10 +740,10 @@ Desarrollo de software, bases de datos y metodologías ágiles.
 En este momento
 
 ### trayectoria.018
-Aprendiendo
+Completado
 
 ### trayectoria.019
-Seguir cursando <b>Probability for AI</b> de Stanford (en curso) para reforzar mi base en probabilidad.
+Terminé <b>Probability for AI</b> de Stanford (12 oct – 23 nov 2026), con proyecto final, para reforzar mi base en probabilidad. Su certificado está en la sección Certificados.
 
 ### trayectoria.020
 Publicando
@@ -1590,6 +1590,21 @@ Feria de Estudiantes Emprendedores · Región Occidental
 
 ### certificados.107
 Emprendimiento <small>1</small>
+
+### certificados.108
+Stanford — Probability for AI
+
+### certificados.109
+Certificado de finalización de Probability for AI, Stanford
+
+### certificados.110
+Stanford University · Christopher Piech y Mehran Sahami
+
+### certificados.111
+Probability for AI <span class="nowrap">(basado en CS109)</span>
+
+### certificados.112
+12 oct – 23 nov 2026
 
 ### proyectos.150
 Kerni · IA para la salud del PC

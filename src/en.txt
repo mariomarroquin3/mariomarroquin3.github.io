@@ -416,10 +416,10 @@ Software development, databases and agile methodologies.
 Right now
 
 ### trayectoria.018
-Learning
+Completed
 
 ### trayectoria.019
-Keep taking Stanford's <b>Probability for AI</b> (ongoing) to strengthen my foundation in probability.
+Finished Stanford's <b>Probability for AI</b> (Oct 12 – Nov 23, 2026), with a final project, to strengthen my foundation in probability. Its certificate is in the Certificates section.
 
 ### trayectoria.020
 Publishing
@@ -978,6 +978,21 @@ Nov 15, 2026
 
 ### certificados.107
 Entrepreneurship <small>1</small>
+
+### certificados.108
+Stanford — Probability for AI
+
+### certificados.109
+Stanford Probability for AI Certificate of Completion
+
+### certificados.110
+Stanford University · Christopher Piech and Mehran Sahami
+
+### certificados.111
+Probability for AI <span class="nowrap">(based on CS109)</span>
+
+### certificados.112
+Oct 12 – Nov 23, 2026
 
 ### proyectos.150
 Kerni · AI for PC health
